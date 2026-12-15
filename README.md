@@ -1,6 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,100:1E40AF&height=140&section=header&text=Supritha%20C%20M&fontColor=FFFFFF&fontSize=40&fontAlignY=40&desc=Computer%20Science%20Engineering%20Student&descSize=16&descAlignY=62" width="100%" alt="Supritha C M banner" />
 
-Hi, I'm Supritha C M
 
 I am a Computer Science Engineering student at **RV Institute of Technology and Management**, focused on building practical, data-driven solutions. My interests include **data analysis**, **retrieval-augmented generation (RAG)**, and applying **software engineering** to real-world problems.
 
@@ -12,8 +11,6 @@ I am a Computer Science Engineering student at **RV Institute of Technology and 
 - Building RAG-based applications
 - Developing accessible and useful web applications
 - Strengthening my skills in Python and software development
-
-**Recent Projects:** Dyslexia Dashboard, A* Grid Navigator, and Alzheimer's Detection.
 
 ---
 
