@@ -33,7 +33,6 @@ I am a Computer Science Engineering student at **RV Institute of Technology and 
 **Web & Tools** &nbsp;
 ![Responsive Web](https://img.shields.io/badge/Responsive_Web-172554?style=flat-square&logo=googlechrome&logoColor=60A5FA)
 ![Dashboards](https://img.shields.io/badge/Dashboards-172554?style=flat-square&logo=plotly&logoColor=60A5FA)
-![Git](https://img.shields.io/badge/Git-172554?style=flat-square&logo=git&logoColor=60A5FA)
 ![GitHub](https://img.shields.io/badge/GitHub-172554?style=flat-square&logo=github&logoColor=60A5FA)
 
 ---
